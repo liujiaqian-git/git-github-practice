@@ -23,3 +23,15 @@
 | 23:26 | 远端仓库实战 |
 | 27:33 | GitHub 入门 |
 | 32:29 | GitHub 多人协作 |
+
+## 项目结构
+
+- `src/hello.py`：用来体验「修改 → 暂存 → 提交」的问候脚本
+- `docs/git-notes.md`：Git 核心概念与常用命令笔记
+- `.gitignore`：告诉 Git 哪些本地文件不需要跟踪
+
+## 运行示例
+
+```powershell
+python src/hello.py
+```
