@@ -35,3 +35,11 @@
 ```powershell
 python src/hello.py
 ```
+
+## 实操结果
+
+- 本地仓库使用 `main` 分支，包含初始化、提交、功能分支合并和工作树修复的完整提交图
+- 已登录 GitHub 账号 `liujiaqian-git`，认证由 VS Code 的 GitHub 身份验证与 Git Credential Manager 完成
+- 远端仓库：[liujiaqian-git/git-github-practice](https://github.com/liujiaqian-git/git-github-practice)
+- 本地 `main` 已跟踪 `origin/main`，可通过 `git push`、`git pull` 同步
+- 提交作者为 `刘嘉倩`，邮箱使用 GitHub 提供的 `noreply` 地址

@@ -18,10 +18,10 @@
 
 ## 阶段三：GitHub
 
-- [ ] 注册 GitHub 账号并登录 VS Code
-- [ ] 新建远端仓库并添加 `origin`
-- [ ] 推送 `main` 分支并验证远端内容
-- [ ] 了解 Fork、Issue、Pull Request 协作流程
+- [x] 注册 GitHub 账号并登录 VS Code
+- [x] 新建远端仓库并添加 `origin`
+- [x] 推送 `main` 分支并验证远端内容
+- [x] 了解 Fork、Issue、Pull Request 协作流程
 
 ## 学习原则
 
@@ -31,3 +31,12 @@
 4. 公共分支上用 `revert` 撤销，不随意改写已推送的历史。
 
 > 小结：把每一次本地提交、分支合并和远端推送都当作一次可回看的实验。
+
+## 实操完成情况
+
+- GitHub 账号：`liujiaqian-git`
+- 远端仓库：<https://github.com/liujiaqian-git/git-github-practice>
+- 远端名称：`origin`
+- 跟踪关系：本地 `main` → `origin/main`
+- 公开提交使用 GitHub 提供的 `noreply` 邮箱，不暴露真实邮箱
+- Fork、Issue、Pull Request 的流程已整理在 `docs/git-notes.md`，未向他人的仓库发起贡献
