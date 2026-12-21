@@ -1,0 +1,12 @@
+# 日志和临时文件：留在工作区，但不交给 Git
+*.log
+*.tmp
+
+# 本地环境与依赖：每台电脑可能不同
+.env
+.venv/
+node_modules/
+
+# 操作系统自动生成的文件
+.DS_Store
+Thumbs.db
