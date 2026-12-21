@@ -28,6 +28,7 @@
 
 - `src/hello.py`：用来体验「修改 → 暂存 → 提交」的问候脚本
 - `docs/git-notes.md`：Git 核心概念与常用命令笔记
+- `docs/collaboration-guide.md`：GitHub 多人协作与 Pull Request 实操指南
 - `.gitignore`：告诉 Git 哪些本地文件不需要跟踪
 
 ## 运行示例
